@@ -1,0 +1,5 @@
+text# Ignore Visual Studio temporary files, build results, and cfg files
+/[Dd]ebug/
+/[Rr]elease/
+/[Aa]x/
+.vs/
