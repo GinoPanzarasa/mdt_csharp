@@ -15,17 +15,24 @@ class Vendedora
     {
         if (saldo < 1000)
         {
-            return deuda;
+            deudor = true;
         }
-        deuda = true;
-        return deuda;
+        return deudor;
     }
 
 
-    public int getSaldo()
+    public double getSaldo()
     {
         return saldo;
 
+    }
+
+    public string setInfoVend(string aliasVend, string apellidoVend, string nombreVend)
+    {
+        this.alias = aliasVend;
+        this.apellido = apellidoVend;
+        this.nombre = nombreVend;
+        return "Alias: " + alias + "\n Apellido: " + apellido + "\n Nombre: " + nombre;
     }
 
     public string getInfoVend()

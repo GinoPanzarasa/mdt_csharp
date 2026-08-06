@@ -1,0 +1,5 @@
+C:\GinTech\C#\MartinaDiTrentoApp\MDT\MDT\obj\Debug\net10.0\MDT.GeneratedMSBuildEditorConfig.editorconfig
+C:\GinTech\C#\MartinaDiTrentoApp\MDT\MDT\obj\Debug\net10.0\MDT.AssemblyInfoInputs.cache
+C:\GinTech\C#\MartinaDiTrentoApp\MDT\MDT\obj\Debug\net10.0\MDT.AssemblyInfo.cs
+C:\GinTech\C#\MartinaDiTrentoApp\MDT\MDT\obj\Debug\net10.0\MDT.csproj.CoreCompileInputs.cache
+C:\GinTech\C#\MartinaDiTrentoApp\MDT\MDT\obj\Debug\net10.0\MDT.sourcelink.json
